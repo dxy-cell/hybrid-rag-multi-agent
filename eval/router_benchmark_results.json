@@ -1,0 +1,564 @@
+{
+  "summary": {
+    "total": 60,
+    "correct": 54,
+    "accuracy_pct": 90.0,
+    "llm_only_total": 54,
+    "llm_only_accuracy_pct": 88.89,
+    "confusion_matrix": {
+      "tp_rag": 30,
+      "tn_direct": 24,
+      "fp_direct_as_rag": 6,
+      "fn_rag_as_direct": 0
+    },
+    "rag_precision_pct": 83.33,
+    "rag_recall_pct": 100.0,
+    "rag_f1_pct": 90.91,
+    "mean_latency_ms": 175.5,
+    "llm_mean_latency_ms": 195.0,
+    "llm_p50_latency_ms": 0.0,
+    "llm_p95_latency_ms": 635.4
+  },
+  "records": [
+    {
+      "id": 1,
+      "category": "direct_regex",
+      "query": "你好，介绍一下你能做什么",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 2,
+      "category": "direct_regex",
+      "query": "谢谢你的帮助，再见",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 3,
+      "category": "direct_regex",
+      "query": "早上好，今天有什么可以帮我？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 4,
+      "category": "direct_regex",
+      "query": "你是谁？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 5,
+      "category": "direct_regex",
+      "query": "Hi, what can you do?",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 6,
+      "category": "direct_regex",
+      "query": "拜拜，下次再聊",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 7,
+      "category": "direct_llm_tech",
+      "query": "Python 中列表和元组的核心区别是什么？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 443.4
+    },
+    {
+      "id": 8,
+      "category": "direct_llm_tech",
+      "query": "HTTP 状态码 502 和 504 分别代表什么含义？",
+      "expected": "direct",
+      "predicted": "rag",
+      "correct": false,
+      "latency_ms": 696.3
+    },
+    {
+      "id": 9,
+      "category": "direct_llm_tech",
+      "query": "解释一下 Git 中 merge 和 rebase 的主要差异",
+      "expected": "direct",
+      "predicted": "rag",
+      "correct": false,
+      "latency_ms": 523.0
+    },
+    {
+      "id": 10,
+      "category": "direct_llm_tech",
+      "query": "什么是 TCP 三次握手？用两句话概括",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 649.4
+    },
+    {
+      "id": 11,
+      "category": "direct_llm_tech",
+      "query": "Docker 镜像和容器之间是什么关系？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 446.1
+    },
+    {
+      "id": 12,
+      "category": "direct_llm_tech",
+      "query": "SQL 中 INNER JOIN 和 LEFT JOIN 有什么不同？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 388.5
+    },
+    {
+      "id": 13,
+      "category": "direct_llm_tech",
+      "query": "Linux 下怎么查看某个端口被哪个进程占用？",
+      "expected": "direct",
+      "predicted": "rag",
+      "correct": false,
+      "latency_ms": 528.6
+    },
+    {
+      "id": 14,
+      "category": "direct_llm_tech",
+      "query": "PyTorch 里 model.eval() 和 torch.no_grad() 分别起什么作用？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 493.5
+    },
+    {
+      "id": 15,
+      "category": "direct_llm_tech",
+      "query": "FastAPI 相比 Flask 的主要优势有哪些？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 391.0
+    },
+    {
+      "id": 16,
+      "category": "direct_llm_tech",
+      "query": "解释一下什么是梯度消失问题",
+      "expected": "direct",
+      "predicted": "rag",
+      "correct": false,
+      "latency_ms": 635.4
+    },
+    {
+      "id": 17,
+      "category": "direct_llm_tech",
+      "query": "Redis 为什么读写速度这么快？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 386.8
+    },
+    {
+      "id": 18,
+      "category": "direct_llm_tech",
+      "query": "JSON 和 YAML 格式各自的优缺点是什么？",
+      "expected": "direct",
+      "predicted": "rag",
+      "correct": false,
+      "latency_ms": 710.1
+    },
+    {
+      "id": 19,
+      "category": "direct_llm_general",
+      "query": "帮我写一句简短的英文邮件结尾致谢",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 20,
+      "category": "direct_llm_general",
+      "query": "把“端云协同可以显著降低推理成本”翻译成地道的英文",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 21,
+      "category": "direct_llm_general",
+      "query": "帮我拟一个 50 字以内的项目周报开头模板",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 22,
+      "category": "direct_llm_general",
+      "query": "请用通俗的语言解释一下什么是通货膨胀",
+      "expected": "direct",
+      "predicted": "rag",
+      "correct": false,
+      "latency_ms": 497.7
+    },
+    {
+      "id": 23,
+      "category": "direct_llm_general",
+      "query": "写一段 30 字的会议纪要总结示例",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 24,
+      "category": "direct_llm_general",
+      "query": "把下面这句话润色得更正式：这个方案我觉得还行",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 25,
+      "category": "direct_llm_general",
+      "query": "一天喝多少水比较合适？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 420.5
+    },
+    {
+      "id": 26,
+      "category": "direct_llm_general",
+      "query": "给我推荐 3 个提高专注力的时间管理方法",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 466.8
+    },
+    {
+      "id": 27,
+      "category": "direct_llm_general",
+      "query": "如何用英文礼貌地催促对方回复邮件？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 28,
+      "category": "direct_llm_general",
+      "query": "总结一下高效做 PPT 的三个核心原则",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 465.7
+    },
+    {
+      "id": 29,
+      "category": "direct_llm_general",
+      "query": "什么是番茄工作法？",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 415.9
+    },
+    {
+      "id": 30,
+      "category": "direct_llm_general",
+      "query": "帮我起 3 个简洁的技术博客标题，主题是本地部署小模型",
+      "expected": "direct",
+      "predicted": "direct",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 31,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 如何结合小波变换提升工业故障诊断的可解释性？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 32,
+      "category": "rag_standard",
+      "query": "HONAM 相比传统 NAM 在高阶特征交互上有何改进？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 33,
+      "category": "rag_standard",
+      "query": "对比一下 WaveletKernelNet 和 AnchorMoE 在可解释性设计上的核心区别",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 34,
+      "category": "rag_standard",
+      "query": "AnchorMoE 是如何通过锚点机制引导混合专家模型路由的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 35,
+      "category": "rag_standard",
+      "query": "HONAM 在表格数据集上与 NodeGAM 或 NodeGA2M 的性能对比结论是什么？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 36,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 第一层卷积核的物理意义和参数化方式是什么？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 37,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 中使用的是哪种小波基函数？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 38,
+      "category": "rag_standard",
+      "query": "HONAM 的网络架构是如何对特征子集进行建模的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 39,
+      "category": "rag_standard",
+      "query": "AnchorMoE 的损失函数中包含哪些正则化项？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 40,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 在轴承故障数据集上的准确率表现如何？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 41,
+      "category": "rag_standard",
+      "query": "HONAM 如何平衡模型的可解释性与预测精度？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 42,
+      "category": "rag_standard",
+      "query": "AnchorMoE 相比标准 MoE 在路由稳定性上有什么实验证据？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 43,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 论文中是怎么做消融实验验证小波层有效性的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 44,
+      "category": "rag_standard",
+      "query": "HONAM 是否支持二阶以上的特征交互？具体怎么实现？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 45,
+      "category": "rag_standard",
+      "query": "AnchorMoE 中的锚点是在训练过程中动态更新的还是固定的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 46,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 在不同信噪比条件下的实验结果有哪些特点？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 47,
+      "category": "rag_standard",
+      "query": "HONAM 论文里提到的主要局限性或未来工作是什么？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 48,
+      "category": "rag_standard",
+      "query": "AnchorMoE 在哪些公开基准数据集上进行了评估？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 49,
+      "category": "rag_hard",
+      "query": "那篇用小波做卷积核的故障诊断论文，在噪声干扰下的鲁棒性表现怎么样？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 50,
+      "category": "rag_hard",
+      "query": "高阶神经可加模型是怎么避免特征组合爆炸问题的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 51,
+      "category": "rag_hard",
+      "query": "混合专家模型里引入锚点后，对专家负载均衡和可解释性带来了什么影响？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 507.7
+    },
+    {
+      "id": 52,
+      "category": "rag_hard",
+      "query": "工业振动信号诊断里，把连续小波嵌入第一层卷积有什么好处？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 53,
+      "category": "rag_hard",
+      "query": "论文里那套可加模型怎么可视化高阶特征交互的贡献度？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 54,
+      "category": "rag_hard",
+      "query": "基于锚点的专家路由机制如何缓解传统门控网络坍塌的问题？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 55,
+      "category": "rag_hard",
+      "query": "用物理先验约束卷积核参数，相比普通 CNN 在旋转机械诊断上强在哪里？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 493.8
+    },
+    {
+      "id": 56,
+      "category": "rag_hard",
+      "query": "表格数据建模中，高阶可加神经网络和树模型（如 XGBoost）对比结果如何？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 57,
+      "category": "rag_hard",
+      "query": "知识库里那篇混合专家论文是怎么解释每个专家学到的语义分工的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    },
+    {
+      "id": 58,
+      "category": "rag_hard",
+      "query": "小波卷积层学出来的尺度和平移参数在故障特征频率提取上有什么规律？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 466.2
+    },
+    {
+      "id": 59,
+      "category": "rag_hard",
+      "query": "神经可加模型扩展到高阶交互时，计算复杂度是怎么控制的？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 505.9
+    },
+    {
+      "id": 60,
+      "category": "rag_hard",
+      "query": "锚点混合专家在推理阶段的额外计算开销大不大？",
+      "expected": "rag",
+      "predicted": "rag",
+      "correct": true,
+      "latency_ms": 0.0
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# 环境变量与密钥
+.env
+*.key
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 模型权重与本地缓存（防超过 GitHub 100MB 限制）
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+hf_cache/
+
+# 本地向量库与原始大体积数据（按需保留或忽略）
+chroma_db/
+faiss_index/
+*.sqlite3
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+{"query": "WaveletKernelNet 如何结合小波变换提升工业故障诊断的可解释性？", "gold_source": "1911.07925v3.md"}
+{"query": "How does WaveletKernelNet design interpretable convolutional kernels for industrial intelligent diagnosis?", "gold_source": "1911.07925v3.md"}
+{"query": "HONAM（Higher-order Neural Additive Models）如何捕捉高阶特征交互同时保持可解释性？", "gold_source": "2209.15409v2.md"}
+{"query": "Why does standard NAM fail on high-order feature interactions and how does HONAM reduce exponential time complexity?", "gold_source": "2209.15409v2.md"}
+{"query": "AnchorMoE 如何通过锚点路由混合专家（Anchor-Routed MoE）实现可解释的时间序列分类？", "gold_source": "AnchorMoE.md"}
+{"query": "How does AnchorMoE ground its classification decisions in raw multivariate time series?", "gold_source": "AnchorMoE.md"}

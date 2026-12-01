@@ -1,0 +1,449 @@
+{
+  "summary": {
+    "total": 16,
+    "route_correct_cnt": 15,
+    "route_acc": 93.75,
+    "direct_llm_ok": 4,
+    "direct_llm_total": 5,
+    "direct_llm_acc": 80.0,
+    "retry_count": 1,
+    "edge_direct_ms": 3174.3790428575135,
+    "cloud_direct_ms": 6661.909142857309,
+    "edge_rag_ms": 13381.786677776998,
+    "cloud_rag_ms": 10324.323811111148,
+    "edge_all_ms": 8916.045837499723,
+    "cloud_all_ms": 8722.017393750093,
+    "edge_cloud_calls": 10,
+    "cloud_only_calls": 16,
+    "call_saved_pct": 37.5,
+    "edge_tokens": 17747,
+    "cloud_tokens": 26397,
+    "token_saved_pct": 32.76887525097549
+  },
+  "edge": [
+    {
+      "route": "direct",
+      "nodes": [
+        "route",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 2114.240400002018,
+      "answer_chars": 242,
+      "num_citations": 0,
+      "cloud_called": false,
+      "cloud_tokens": 0,
+      "category": "direct_regex",
+      "query": "你好，介绍一下你能做什么",
+      "expected_route": "direct",
+      "route_correct": true
+    },
+    {
+      "route": "direct",
+      "nodes": [
+        "route",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 870.601099999476,
+      "answer_chars": 56,
+      "num_citations": 0,
+      "cloud_called": false,
+      "cloud_tokens": 0,
+      "category": "direct_regex",
+      "query": "谢谢你的帮助，再见",
+      "expected_route": "direct",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 8823.99820000137,
+      "answer_chars": 117,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1574,
+      "category": "direct_llm",
+      "query": "Python 中列表和元组的核心区别是什么？",
+      "expected_route": "direct",
+      "route_correct": false
+    },
+    {
+      "route": "direct",
+      "nodes": [
+        "route",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 2439.87560000096,
+      "answer_chars": 100,
+      "num_citations": 0,
+      "cloud_called": false,
+      "cloud_tokens": 0,
+      "category": "direct_llm",
+      "query": "HTTP 状态码 502 和 504 分别代表什么含义？",
+      "expected_route": "direct",
+      "route_correct": true
+    },
+    {
+      "route": "direct",
+      "nodes": [
+        "route",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 1855.1310999973794,
+      "answer_chars": 86,
+      "num_citations": 0,
+      "cloud_called": false,
+      "cloud_tokens": 0,
+      "category": "direct_llm",
+      "query": "帮我写一句简短的英文邮件结尾致谢",
+      "expected_route": "direct",
+      "route_correct": true
+    },
+    {
+      "route": "direct",
+      "nodes": [
+        "route",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 3846.066099999007,
+      "answer_chars": 174,
+      "num_citations": 0,
+      "cloud_called": false,
+      "cloud_tokens": 0,
+      "category": "direct_llm",
+      "query": "解释一下 Git 中 merge 和 rebase 的主要差异",
+      "expected_route": "direct",
+      "route_correct": true
+    },
+    {
+      "route": "direct",
+      "nodes": [
+        "route",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 2270.740800002386,
+      "answer_chars": 91,
+      "num_citations": 0,
+      "cloud_called": false,
+      "cloud_tokens": 0,
+      "category": "direct_llm",
+      "query": "什么是 TCP 三次握手？用两句话概括",
+      "expected_route": "direct",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 13610.165599999164,
+      "answer_chars": 1320,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1790,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 如何结合小波变换提升工业故障诊断的可解释性？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 12385.128099998838,
+      "answer_chars": 1217,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1981,
+      "category": "rag_standard",
+      "query": "HONAM 相比传统 NAM 在高阶特征交互上有何改进？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 15310.218800001167,
+      "answer_chars": 1495,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 2191,
+      "category": "rag_standard",
+      "query": "对比一下 WaveletKernelNet 和 AnchorMoE 在可解释性设计上的核心区别",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 11089.260799999465,
+      "answer_chars": 795,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1543,
+      "category": "rag_standard",
+      "query": "AnchorMoE 是如何通过锚点机制引导混合专家模型路由的？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 6877.770099999907,
+      "answer_chars": 291,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1562,
+      "category": "rag_standard",
+      "query": "HONAM 在表格数据集上与 NodeGAM 或 NodeGA2M 的性能对比结论是什么？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 10322.132399996917,
+      "answer_chars": 704,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1673,
+      "category": "rag_standard",
+      "query": "WaveletKernelNet 第一层卷积核的物理意义和参数化方式是什么？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 9652.386499998101,
+      "answer_chars": 322,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1816,
+      "category": "rag_hard",
+      "query": "那篇用小波做卷积核的故障诊断论文，在噪声干扰下的鲁棒性表现怎么样？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": false,
+      "latency_ms": 10093.809699999838,
+      "answer_chars": 397,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 1176,
+      "category": "rag_hard",
+      "query": "高阶神经可加模型是怎么避免特征组合爆炸问题的？",
+      "expected_route": "rag",
+      "route_correct": true
+    },
+    {
+      "route": "rag",
+      "nodes": [
+        "route",
+        "retrieve",
+        "grade",
+        "retrieve",
+        "grade",
+        "generate"
+      ],
+      "retried": true,
+      "latency_ms": 31095.20809999958,
+      "answer_chars": 2034,
+      "num_citations": 5,
+      "cloud_called": true,
+      "cloud_tokens": 2441,
+      "category": "rag_hard",
+      "query": "混合专家模型里引入锚点后，对专家负载均衡和可解释性带来了什么影响？",
+      "expected_route": "rag",
+      "route_correct": true
+    }
+  ],
+  "cloud": [
+    {
+      "latency_ms": 6878.008500003489,
+      "answer_chars": 678,
+      "cloud_called": true,
+      "cloud_tokens": 1080,
+      "category": "direct_regex",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 2630.6777999998303,
+      "answer_chars": 48,
+      "cloud_called": true,
+      "cloud_tokens": 496,
+      "category": "direct_regex",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 5513.717000001634,
+      "answer_chars": 161,
+      "cloud_called": true,
+      "cloud_tokens": 1597,
+      "category": "direct_llm",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 10441.485499999544,
+      "answer_chars": 206,
+      "cloud_called": true,
+      "cloud_tokens": 3350,
+      "category": "direct_llm",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 2833.0453999988094,
+      "answer_chars": 154,
+      "cloud_called": true,
+      "cloud_tokens": 756,
+      "category": "direct_llm",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 10214.4868999967,
+      "answer_chars": 994,
+      "cloud_called": true,
+      "cloud_tokens": 1894,
+      "category": "direct_llm",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 8121.942900001159,
+      "answer_chars": 341,
+      "cloud_called": true,
+      "cloud_tokens": 1484,
+      "category": "direct_llm",
+      "expected_route": "direct"
+    },
+    {
+      "latency_ms": 11358.138999999937,
+      "answer_chars": 1211,
+      "cloud_called": true,
+      "cloud_tokens": 1725,
+      "category": "rag_standard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 8771.304599998984,
+      "answer_chars": 830,
+      "cloud_called": true,
+      "cloud_tokens": 1790,
+      "category": "rag_standard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 15531.303200001275,
+      "answer_chars": 1958,
+      "cloud_called": true,
+      "cloud_tokens": 2328,
+      "category": "rag_standard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 9221.872599999188,
+      "answer_chars": 751,
+      "cloud_called": true,
+      "cloud_tokens": 1543,
+      "category": "rag_standard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 7004.370499998913,
+      "answer_chars": 314,
+      "cloud_called": true,
+      "cloud_tokens": 1566,
+      "category": "rag_standard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 10457.57610000146,
+      "answer_chars": 716,
+      "cloud_called": true,
+      "cloud_tokens": 1678,
+      "category": "rag_standard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 7864.907700000913,
+      "answer_chars": 288,
+      "cloud_called": true,
+      "cloud_tokens": 1799,
+      "category": "rag_hard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 7897.577499999898,
+      "answer_chars": 393,
+      "cloud_called": true,
+      "cloud_tokens": 1148,
+      "category": "rag_hard",
+      "expected_route": "rag"
+    },
+    {
+      "latency_ms": 14811.863099999755,
+      "answer_chars": 1494,
+      "cloud_called": true,
+      "cloud_tokens": 2163,
+      "category": "rag_hard",
+      "expected_route": "rag"
+    }
+  ]
+}

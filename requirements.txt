@@ -1,0 +1,14 @@
+docling
+langgraph
+langgraph-checkpoint-sqlite
+langchain-openai
+langchain-core
+chromadb
+rank-bm25
+sentence-transformers
+fastapi
+uvicorn
+pydantic
+python-dotenv
+jieba
+tqdm
